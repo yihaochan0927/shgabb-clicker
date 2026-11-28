@@ -334,6 +334,9 @@ function selectVideo() {
         case 6:
             adHandler.src = "videos/Mend_car_crashing_vid.mp4";
             break;
+        case 7:
+            adHandler.src = "videos/Happy_Tree_Friends_Spin_Fun_Knowing_Ya_Without_Music.mp4.mp4";
+            break;
     }
 }
 
